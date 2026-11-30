@@ -47,6 +47,10 @@ Investigate how horizontal cart velocity regularization (`cart_vel` penalty weig
 3. **Configuration Verification:** Always verify active parameters in the generated `params/env.yaml` log snapshot before interpreting TensorBoard curves.
 
 ### Visuals & Telemetry
+<img width="960" height="504" alt="Screenshot 2026-11-30 134858" src="https://github.com/user-attachments/assets/f2b1f96f-9306-46a7-8903-3e3daa5fbc2b" />
+<img width="960" height="504" alt="Screenshot 2026-11-30 134820" src="https://github.com/user-attachments/assets/a456b96c-4b3d-4891-af20-7dbab7f610e0" />
+<img width="960" height="504" alt="Screenshot 2026-11-30 134913" src="https://github.com/user-attachments/assets/c8315530-48ba-4406-922d-52d235ea63b5" />
+
 
 
 ![TensorBoard Learning Curves](cartpole/images/tensorboard_curves.png)
