@@ -21,5 +21,5 @@ Trained 4,096 parallel Franka Panda arms (`1,500` iterations, `147.1M` steps, `s
 * **Lift Performance:** `Episode_Reward/lifting_object: 13.42 / 15.0` (`Mean reward: 149.90`).
 * **3D Placement Accuracy:** `Metrics/object_pose/position_error: 9.61 cm` (`0.0961 m`).
 
-![Franka Lift TensorBoard Curves](franka-manipulation/images/franka_lift_tensorboard.png)
-![Franka Lift 3D Viewer](franka-manipulation/images/franka_lift_viewer.png)
+![Franka Lift TensorBoard Curves](Franka-Panda/images/franka_lift_tensorboard.png)
+![Franka Lift 3D Viewer](Franka-Panda/images/franka_lift_viewer.png)
